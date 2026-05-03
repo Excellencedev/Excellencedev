@@ -1,3 +1,5 @@
+<a href="https://gitroll.io/profile/uvsk86k5TWrh78o8zibc3MWq1AzB2" target="_blank"><img src="https://gitroll.io/api/badges/profiles/v1/uvsk86k5TWrh78o8zibc3MWq1AzB2?theme=dark" alt="GitRoll Profile Badge"/></a>
+
 ## 👋 Hi there, I’m Excellence Ademiluyi
 
 ### 🚀 Who I Am
